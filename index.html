@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>מדיניות פרטיות | Privacy Policy — EdgeDesk</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --brand:      #6366f1;
+      --brand-light:#818cf8;
+      --brand-bg:   #eef2ff;
+      --text:       #1e1b4b;
+      --sub:        #4338ca;
+      --muted:      #6b7280;
+      --faint:      #9ca3af;
+      --border:     #e5e7eb;
+      --bg:         #ffffff;
+      --surface:    #f9fafb;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      font-size: 16px;
+    }
+
+    /* ── Header ── */
+    header {
+      background: linear-gradient(135deg, #4f46e5 0%, #6366f1 50%, #818cf8 100%);
+      color: #fff;
+      padding: 56px 24px 40px;
+      text-align: center;
+    }
+    header .logo {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 64px; height: 64px;
+      background: rgba(255,255,255,0.2);
+      border-radius: 18px;
+      font-size: 28px; font-weight: 800;
+      margin-bottom: 16px;
+      backdrop-filter: blur(4px);
+    }
+    header h1 { font-size: 2rem; font-weight: 800; margin-bottom: 6px; }
+    header p  { font-size: 1rem; opacity: 0.85; }
+    .updated-badge {
+      display: inline-block;
+      margin-top: 16px;
+      background: rgba(255,255,255,0.15);
+      border: 1px solid rgba(255,255,255,0.3);
+      border-radius: 20px;
+      padding: 4px 16px;
+      font-size: 0.8rem;
+      backdrop-filter: blur(4px);
+    }
+
+    /* ── Layout ── */
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+
+    /* ── Language divider ── */
+    .lang-divider {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin: 48px 0 40px;
+    }
+    .lang-divider::before,
+    .lang-divider::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: var(--border);
+    }
+    .lang-divider span {
+      color: var(--brand);
+      font-weight: 700;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      white-space: nowrap;
+    }
+
+    /* ── Section ── */
+    section {
+      margin-bottom: 36px;
+      background: var(--surface);
+      border-radius: 16px;
+      border: 1px solid var(--border);
+      overflow: hidden;
+    }
+    section .section-head {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 18px 24px;
+      background: var(--brand-bg);
+      border-bottom: 1px solid #ddd6fe;
+    }
+    .section-icon {
+      width: 36px; height: 36px;
+      background: var(--brand);
+      border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 16px;
+      flex-shrink: 0;
+    }
+    section h2 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--sub);
+    }
+    section .section-body {
+      padding: 20px 24px;
+    }
+    section p { color: #374151; margin-bottom: 10px; }
+    section p:last-child { margin-bottom: 0; }
+    section ul {
+      padding-right: 20px;
+      color: #374151;
+    }
+    section ul li { margin-bottom: 8px; }
+    section ul li:last-child { margin-bottom: 0; }
+
+    /* ── Highlight box ── */
+    .highlight {
+      background: #fffbeb;
+      border: 1px solid #fcd34d;
+      border-radius: 10px;
+      padding: 14px 18px;
+      font-size: 0.9rem;
+      color: #92400e;
+      margin-top: 12px;
+    }
+    .highlight-blue {
+      background: var(--brand-bg);
+      border: 1px solid #c7d2fe;
+      border-radius: 10px;
+      padding: 14px 18px;
+      font-size: 0.9rem;
+      color: #3730a3;
+      margin-top: 12px;
+    }
+
+    /* ── Contact ── */
+    .contact-link {
+      display: inline-block;
+      background: var(--brand);
+      color: #fff;
+      text-decoration: none;
+      padding: 10px 22px;
+      border-radius: 10px;
+      font-weight: 600;
+      margin-top: 12px;
+      transition: background 0.2s;
+    }
+    .contact-link:hover { background: #4f46e5; }
+
+    /* ── Footer ── */
+    footer {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      padding: 32px 24px;
+      text-align: center;
+    }
+    .footer-note {
+      max-width: 660px;
+      margin: 0 auto;
+      background: #fef3c7;
+      border: 1px solid #fcd34d;
+      border-radius: 12px;
+      padding: 16px 20px;
+      font-size: 0.9rem;
+      color: #78350f;
+      margin-bottom: 20px;
+    }
+    footer p { font-size: 0.8rem; color: var(--faint); }
+
+    /* ── RTL / LTR blocks ── */
+    .rtl { direction: rtl; text-align: right; }
+    .ltr { direction: ltr; text-align: left; }
+
+    /* ── Responsive ── */
+    @media (max-width: 600px) {
+      header h1  { font-size: 1.5rem; }
+      .container { padding: 32px 16px 60px; }
+      section .section-body { padding: 16px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ════ HEADER ════ -->
+<header>
+  <div class="logo">E</div>
+  <h1>מדיניות פרטיות</h1>
+  <p>Privacy Policy — EdgeDesk</p>
+  <div class="updated-badge">עדכון אחרון: 17 במאי 2026 &nbsp;|&nbsp; Last updated: May 17, 2026</div>
+</header>
+
+<div class="container">
+
+  <!-- ════════════════════════════
+       HEBREW SECTION
+  ════════════════════════════ -->
+  <div class="rtl">
+
+    <!-- 1. איסוף מידע -->
+    <section>
+      <div class="section-head">
+        <div class="section-icon">📋</div>
+        <h2>1. איסוף מידע</h2>
+      </div>
+      <div class="section-body">
+        <p>אנו אוספים את הסוגים הבאים של מידע אישי:</p>
+        <ul>
+          <li><strong>פרטי זיהוי:</strong> שם פרטי, שם משפחה וכתובת אימייל בעת ההרשמה לאפליקציה.</li>
+          <li><strong>סיסמה:</strong> הסיסמה שלך מוצפנת ומאוחסנת בצורה מאובטחת באמצעות מנגנון Secure Store של המכשיר — אינה נשמרת בטקסט גלוי ואינה נשלחת לשרתים חיצוניים.</li>
+          <li><strong>נתוני מסחר:</strong> פוזיציות, יומן טריידים, הערות, ופלייבוק — נשמרים <strong>מקומית בטלפון שלך בלבד</strong> ואינם מועלים לשרת כלשהו.</li>
+          <li><strong>תמונות ומדיה:</strong> בגרסאות עתידיות, האפליקציה עשויה לגשת לגלריה ולמצלמה לצורך העלאת גרפי מסחר לניתוח.</li>
+          <li><strong>נתוני שימוש:</strong> מידע טכני אנונימי עשוי להיאסף לצורכי שיפור האפליקציה.</li>
+        </ul>
+        <div class="highlight-blue">
+          💡 <strong>חשוב לדעת:</strong> כלל נתוני המסחר שלך (טריידים, ניתוחים, יומן) שמורים אך ורק במכשיר שלך. אנו אין לנו גישה אליהם.
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. שימוש במידע -->
+    <section>
+      <div class="section-head">
+        <div class="section-icon">🎯</div>
+        <h2>2. שימוש במידע</h2>
+      </div>
+      <div class="section-body">
+        <p>המידע שנאסף משמש אך ורק למטרות הבאות:</p>
+        <ul>
+          <li>אימות זהות ואפשרות כניסה לחשבון (כולל כניסה ביומטרית — Face ID / טביעת אצבע).</li>
+          <li>הצגת נתוני המסחר האישיים שלך בממשק האפליקציה.</li>
+          <li>ניתוח גרפי מסחר באמצעות Claude AI (מבית Anthropic) — הנתונים נשלחים ל-API ואינם נשמרים על-ידי Anthropic לאחר עיבוד הבקשה.</li>
+          <li>שיפור חוויית המשתמש ותפקוד האפליקציה.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 3. פרסומות ו-Cookies -->
+    <section>
+      <div class="section-head">
+        <div class="section-icon">📢</div>
+        <h2>3. פרסומות ו-Cookies</h2>
+      </div>
+      <div class="section-body">
+        <p>כרגע האפליקציה <strong>אינה</strong> מציגה פרסומות.</p>
+        <p>בעתיד, אנו עשויים לשלב את שירות <strong>Google AdMob</strong> להצגת פרסומות. במקרה כזה:</p>
+        <ul>
+          <li>Google AdMob עשויה לאסוף מזהה פרסום ייחודי של המכשיר.</li>
+          <li>תוצג הודעת הסכמה בהתאם לתקנות ה-GDPR ו-CCPA לפני כל איסוף.</li>
+          <li>תוכל לבטל פרסומות מותאמות אישית בהגדרות המכשיר שלך.</li>
+        </ul>
+        <div class="highlight">
+          ⚠️ כל שינוי מהותי במדיניות הפרסומות ידרוש עדכון מדיניות הפרטיות ויימסר לך מראש.
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. שיתוף עם צד שלישי -->
+    <section>
+      <div class="section-head">
+        <div class="section-icon">🔒</div>
+        <h2>4. שיתוף עם צד שלישי</h2>
+      </div>
+      <div class="section-body">
+        <p><strong>אנו לא מוכרים, לא סוחרים ולא מעבירים את המידע האישי שלך לצדדים שלישיים.</strong></p>
+        <p>החריגים היחידים:</p>
+        <ul>
+          <li><strong>Anthropic (Claude API):</strong> גרפים ותמונות שתשלח לניתוח AI יועברו ל-API. Anthropic אינה שומרת נתונים אלו לאחר עיבוד הבקשה.</li>
+          <li><strong>Google AdMob</strong> (בעתיד, בכפוף להסכמתך): עשויה לקבל מזהה מכשיר לצורך מיקוד פרסומות.</li>
+          <li><strong>ציות לחוק:</strong> אם נידרש על-פי דין, עשויים להעביר מידע לרשויות.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 5. אבטחת מידע -->
+    <section>
+      <div class="section-head">
+        <div class="section-icon">🛡️</div>
+        <h2>5. אבטחת מידע</h2>
+      </div>
+      <div class="section-body">
+        <p>אנו נוקטים באמצעים הבאים להגנה על המידע שלך:</p>
+        <ul>
+          <li><strong>Secure Store:</strong> הסיסמה ומפתח ה-API מאוחסנים ב-Secure Enclave של המכשיר — מוגנים בהצפנה ברמת החומרה.</li>
+          <li><strong>אחסון מקומי:</strong> נתוני המסחר נשמרים רק על המכשיר שלך ואינם מועברים לשרתים.</li>
+          <li><strong>אימות ביומטרי:</strong> האפליקציה תומכת ב-Face ID וטביעת אצבע ככניסה מאובטחת.</li>
+          <li><strong>ללא העברת סיסמה:</strong> הסיסמה שלך לעולם אינה נשלחת ברשת.</li>
+        </ul>
+        <div class="highlight-blue">
+          🔐 יש לשמור את הטלפון נעול ולא להתקין אפליקציות ממקורות לא מוכרים כדי לשמור על בטיחות הנתונים.
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. זכויות המשתמש -->
+    <section>
+      <div class="section-head">
+        <div class="section-icon">⚖️</div>
+        <h2>6. זכויות המשתמש</h2>
+      </div>
+      <div class="section-body">
+        <p>יש לך את הזכויות הבאות בנוגע למידע שלך:</p>
+        <ul>
+          <li><strong>זכות גישה:</strong> כל הנתונים שלך נגישים ישירות דרך האפליקציה.</li>
+          <li><strong>זכות מחיקה:</strong> מחיקת החשבון מהאפליקציה (דרך "שכחת סיסמה?" ← "מחק חשבון") תסיר את כל הנתונים מהמכשיר, כולל מהאחסון המוצפן.</li>
+          <li><strong>זכות תיקון:</strong> ניתן לעדכן פרטים אישיים בהגדרות האפליקציה.</li>
+          <li><strong>זכות ניוד:</strong> כיוון שהנתונים מקומיים, הם נמצאים ברשותך המלאה בכל עת.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 7. יצירת קשר -->
+    <section>
+      <div class="section-head">
+        <div class="section-icon">✉️</div>
+        <h2>7. יצירת קשר</h2>
+      </div>
+      <div class="section-body">
+        <p>לשאלות, בקשות או תלונות בנושא פרטיות, ניתן לפנות אלינו:</p>
+        <a class="contact-link" href="mailto:gunr1122@gmail.com">gunr1122@gmail.com</a>
+        <p style="margin-top:12px; font-size:0.9rem; color:#6b7280;">נשתדל להשיב תוך 7 ימי עסקים.</p>
+      </div>
+    </section>
+
+  </div><!-- /rtl -->
+
+  <!-- ════ LANGUAGE DIVIDER ════ -->
+  <div class="lang-divider">
+    <span>🌐 English Version</span>
+  </div>
+
+  <!-- ════════════════════════════
+       ENGLISH SECTION
+  ════════════════════════════ -->
+  <div class="ltr">
+
+    <!-- 1. Information We Collect -->
+    <section>
+      <div class="section-head">
+        <div class="section-icon">📋</div>
+        <h2>1. Information We Collect</h2>
+      </div>
+      <div class="section-body">
+        <p>We collect the following types of personal information:</p>
+        <ul>
+          <li><strong>Identification data:</strong> First name, last name, and email address upon registration.</li>
+          <li><strong>Password:</strong> Your password is encrypted and stored securely using the device's Secure Store mechanism — it is never stored in plain text and is never transmitted to external servers.</li>
+          <li><strong>Trading data:</strong> Positions, trade journal, notes, and playbook — stored <strong>locally on your device only</strong> and never uploaded to any server.</li>
+          <li><strong>Images &amp; media:</strong> In future versions, the app may access your photo library and camera to upload trading charts for AI analysis.</li>
+          <li><strong>Usage data:</strong> Anonymous technical information may be collected to improve the app.</li>
+        </ul>
+        <div class="highlight-blue">
+          💡 <strong>Important:</strong> All your trading data (trades, analyses, journal) is stored exclusively on your device. We have no access to it.
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. How We Use Your Information -->
+    <section>
+      <div class="section-head">
+        <div class="section-icon">🎯</div>
+        <h2>2. How We Use Your Information</h2>
+      </div>
+      <div class="section-body">
+        <p>Collected information is used solely for the following purposes:</p>
+        <ul>
+          <li>Identity verification and account access (including biometric login — Face ID / fingerprint).</li>
+          <li>Displaying your personal trading data within the app interface.</li>
+          <li>Analysing trading charts via Claude AI (Anthropic) — data is sent to the API and is not retained by Anthropic after processing.</li>
+          <li>Improving user experience and app functionality.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 3. Advertising & Cookies -->
+    <section>
+      <div class="section-head">
+        <div class="section-icon">📢</div>
+        <h2>3. Advertising &amp; Cookies</h2>
+      </div>
+      <div class="section-body">
+        <p>The app currently displays <strong>no advertisements</strong>.</p>
+        <p>In the future, we may integrate <strong>Google AdMob</strong> for advertising. If and when this happens:</p>
+        <ul>
+          <li>Google AdMob may collect a unique advertising identifier from your device.</li>
+          <li>A consent prompt will be shown in accordance with GDPR and CCPA regulations before any data collection.</li>
+          <li>You can opt out of personalised ads through your device settings.</li>
+        </ul>
+        <div class="highlight">
+          ⚠️ Any material change to our advertising policy will require a privacy policy update and will be communicated to you in advance.
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Third-Party Sharing -->
+    <section>
+      <div class="section-head">
+        <div class="section-icon">🔒</div>
+        <h2>4. Third-Party Sharing</h2>
+      </div>
+      <div class="section-body">
+        <p><strong>We do not sell, trade, or transfer your personal information to third parties.</strong></p>
+        <p>The only exceptions are:</p>
+        <ul>
+          <li><strong>Anthropic (Claude API):</strong> Charts or images submitted for AI analysis are forwarded to the API. Anthropic does not retain this data after processing the request.</li>
+          <li><strong>Google AdMob</strong> (future, subject to your consent): May receive a device identifier for ad targeting.</li>
+          <li><strong>Legal compliance:</strong> We may disclose information to authorities if required by law.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 5. Data Security -->
+    <section>
+      <div class="section-head">
+        <div class="section-icon">🛡️</div>
+        <h2>5. Data Security</h2>
+      </div>
+      <div class="section-body">
+        <p>We take the following measures to protect your information:</p>
+        <ul>
+          <li><strong>Secure Store:</strong> Passwords and API keys are stored in the device's Secure Enclave — protected by hardware-level encryption.</li>
+          <li><strong>Local storage:</strong> Trading data is saved only on your device and is never transmitted to external servers.</li>
+          <li><strong>Biometric authentication:</strong> The app supports Face ID and fingerprint for secure login.</li>
+          <li><strong>No password transmission:</strong> Your password is never sent over the network.</li>
+        </ul>
+        <div class="highlight-blue">
+          🔐 Keep your device locked and avoid installing apps from unknown sources to maintain data security.
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Your Rights -->
+    <section>
+      <div class="section-head">
+        <div class="section-icon">⚖️</div>
+        <h2>6. Your Rights</h2>
+      </div>
+      <div class="section-body">
+        <p>You have the following rights regarding your data:</p>
+        <ul>
+          <li><strong>Right of access:</strong> All your data is directly accessible through the app.</li>
+          <li><strong>Right to erasure:</strong> Deleting your account via "Forgot Password?" → "Delete Account" removes all data from the device, including encrypted storage.</li>
+          <li><strong>Right to rectification:</strong> Personal details can be updated in the app's Settings screen.</li>
+          <li><strong>Right to portability:</strong> Since data is local, it is entirely in your possession at all times.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 7. Contact Us -->
+    <section>
+      <div class="section-head">
+        <div class="section-icon">✉️</div>
+        <h2>7. Contact Us</h2>
+      </div>
+      <div class="section-body">
+        <p>For any questions, requests, or complaints regarding privacy, please contact us:</p>
+        <a class="contact-link" href="mailto:gunr1122@gmail.com">gunr1122@gmail.com</a>
+        <p style="margin-top:12px; font-size:0.9rem; color:#6b7280;">We will endeavour to respond within 7 business days.</p>
+      </div>
+    </section>
+
+  </div><!-- /ltr -->
+
+</div><!-- /container -->
+
+<!-- ════ FOOTER ════ -->
+<footer>
+  <div class="footer-note">
+    <strong>עברית:</strong> מדיניות זו עשויה להתעדכן. המשך השימוש באפליקציה מהווה הסכמה לתנאים המעודכנים.<br/>
+    <strong>English:</strong> This policy may be updated from time to time. Continued use of the app constitutes acceptance of the revised terms.
+  </div>
+  <p>© 2026 EdgeDesk &nbsp;·&nbsp; All rights reserved</p>
+</footer>
+
+</body>
+</html>
